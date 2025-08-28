@@ -1,0 +1,21 @@
+Why is Data Science called the new electricity?
+
+Data Science is often referred to as the 'new electricity' because of its transformative power across industries, 
+similar to how electricity revolutionized the world in the 19th and 20th centuries. Just as electricity became 
+a foundation for modern living—powering industries, homes, and communication—data science is becoming the backbone 
+of the digital age.
+
+Timeline of Evolution:
+- 1960s–1970s: Early statistics and computing foundations.
+- 1980s–1990s: Growth of databases, machine learning concepts.
+- 2000s: Emergence of big data and the internet.
+- 2010s: AI and data-driven business decisions.
+- 2020s: Ubiquitous AI applications and real-time analytics.
+
+Real-World Applications:
+1. Healthcare: Predicting diseases, personalized medicine, AI diagnostics.
+2. Finance: Fraud detection, algorithmic trading, credit scoring.
+3. Government/Marketing: Smart cities, targeted advertising, policy-making.
+
+Data science enables organizations to unlock value from data, improve decision-making, and innovate, making it 
+as revolutionary to the 21st century as electricity was to the 20th century.

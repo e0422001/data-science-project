@@ -1,0 +1,23 @@
+Role Exploration: Data Scientist
+
+Responsibilities:
+- Collect, clean, and analyze large datasets.
+- Build predictive models and apply machine learning techniques.
+- Translate data insights into business strategies.
+- Communicate findings with visualization and storytelling.
+
+Skills:
+- Strong statistical and analytical skills.
+- Knowledge of Python, R, SQL, and ML libraries.
+- Data visualization (Tableau, PowerBI, matplotlib, ggplot2).
+- Problem-solving and communication.
+
+Tools:
+- Python, R, Jupyter, TensorFlow, Spark, SQL, Tableau.
+
+Example LinkedIn Job Post (summary of requirements):
+1. Proficiency in Python/R.
+2. Experience with machine learning.
+3. SQL and data querying.
+4. Communication skills.
+5. Cloud platform familiarity (AWS/GCP/Azure).
